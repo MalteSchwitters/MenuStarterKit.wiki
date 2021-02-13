@@ -1,6 +1,6 @@
 These instructions lead you through the process of integrating the Menu Starter Kit plugin into your project.
 
-## 1. Download and install the plugin
+## Download and install the plugin
 
 You can get the plugin in one of three ways:
 1. Install it as engine plugin using the [Epic Games Launcher](https://www.unrealengine.com/marketplace/en-US/product/menu-starter-kit)
