@@ -52,10 +52,12 @@ Add the following axis mappings with a keyboard **AND** a gamepad mapping of you
 - MoveForward
 - MoveRight
 
+![](https://lh5.googleusercontent.com/2LnV9USAl91eXpEhpio6pQaiAZGPlzmGES1SMNKvUlW7ZvtlrW_9iqkhXWDpeELG1QL_kQDKmMUdV75L8lZgCMXP3cOT3E6GCH-wIsizs_edVXaPzSBG7uzuDteHxQAuhdgVFw03)
 
 ## [optional] Remove the dashed outline around focused UI items
 By default there is a dashed outline around the UI element that has user focus. You can remove this indicator if you want. To do this, open the project settings and navigate to _Engine - User Interface_. Set _Render Focus Rule_ to _Never_.
 
+![](https://lh3.googleusercontent.com/sgwzO4Ua06XwUF_s3oYAxVhX8OTjdtiPGWvlxyGB4wVP2TKBex_n5Xkq5RX5WEWDaua1Cc5RawFP--43N1gpK-JDQ6fZKbBiN9eoD2S9teLpm4roTzO5ZL7nPROrHbdHCdiJt43a)
 
 ## Testing the menu
 Open the map **MainMenuLevel** in _MenuStarterKit/Levels/_ and press play. You should now be able to use the functionality shown in the demo projects and video. Play and test it and then continue with the other tutorials to configure the menu.
