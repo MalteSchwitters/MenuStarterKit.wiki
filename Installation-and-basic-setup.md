@@ -33,7 +33,7 @@ If you cloned the repository you will not have the _Binaries_ and _Intermediate_
 
 ## Setting the game instance
 
-Now open the project settings and navigate to _Project - Maps & Modes_. Set the Game Instance Class to _BP_GameInstance_ and the Game Default Map to _MainMenuLevel_.
+Now open the project settings and navigate to _Project - Maps & Modes_. Set the _Game Instance Class_ to *BP_GameInstance* and the Game Default Map to *MainMenuLevel*.
 
 
 ## Setting up Input for the example
