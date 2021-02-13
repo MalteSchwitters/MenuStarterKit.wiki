@@ -11,3 +11,7 @@ The menu uses the UE4 localization dashboard. This is an experimental feature th
 3. Select the language selection component and add your languages in the details. In 4. this case I added English and German.
 4. Switch to the Graph perspective.
 5. You should see two red comment boxes: One loads the currently selected language and the other changes it. Extend these to match the languages you added in step 3. The index of the switch statements and the UI component have to be the same for each language!
+
+![](https://lh4.googleusercontent.com/LdEL30wq_DwA97e-_u9EtOtgw4nbRKvW-uwlWp8F3N0hsp5dDn8P6dVOiYko7dz6-wCxokA7BDURfSdq7hqCQRkqFNmXQGcl8jigPmBQEREFcN33sUTYFZj-W2EFLFpWKhIHBDJY)
+
+![](https://lh4.googleusercontent.com/C_RSJ8zGJK1h_XKAnX69-U2BkiWVooU2dVTesfGfeX_fb2j9-LnvqVigJ7T2j__3lTq_gB92h0sgOGiOUgCjno9n7kLVV65KY4sTZR88sfZMRlgX_jBuD5aKrpD2e1Dgahk-H9gd)
