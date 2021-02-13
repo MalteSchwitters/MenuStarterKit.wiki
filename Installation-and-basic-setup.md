@@ -1,6 +1,6 @@
 These instructions lead you through the process of integrating the Menu Starter Kit plugin into your project.
 
-## Download and install the plugin
+# Download and install the plugin
 
 You can get the plugin in one of three ways:
 1. Install it as engine plugin using the [Epic Games Launcher](https://www.unrealengine.com/marketplace/en-US/product/menu-starter-kit)
@@ -31,3 +31,21 @@ Project
 
 If you cloned the repository you will not have the _Binaries_ and _Intermediate_ folders. These will be generated when you compile the plugin. The editor should do this automatically when started.
 
+
+# Setting up Input for the example
+
+Open the project settings and navigate to Engine - Input. Add the following action mappings with a keyboard **and** a gamepad mapping of your choice: 
+- Pause
+- ShowFPS
+- Quicksave
+- Fire
+- Jump
+
+Add the following axis mappings with a keyboard **and** a gamepad mapping of your choice:
+- TurnRate
+- LookUpRate
+- MoveForward
+- MoveRight
+
+# [optional] Remove the dashed outline around focused UI items
+By default there is a dashed outline around the UI element that has user focus. You can remove this indicator if you want. To do this, open the project settings and navigate to _Engine _- _User Interface_. Set _Render Focus Rule_ to _Never_.
