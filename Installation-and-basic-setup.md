@@ -29,5 +29,5 @@ Project
 | Project.uproject
 ````
 
-If you cloned the repository you will not have the _Binaries_ and _Intermediate_ folders. These will bee generated when you compile the plugin. The editor should do this automatically when started.
+If you cloned the repository you will not have the _Binaries_ and _Intermediate_ folders. These will be generated when you compile the plugin. The editor should do this automatically when started.
 
