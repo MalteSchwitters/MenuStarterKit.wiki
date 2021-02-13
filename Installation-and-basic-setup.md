@@ -31,21 +31,21 @@ Project
 
 If you cloned the repository you will not have the _Binaries_ and _Intermediate_ folders. These will be generated when you compile the plugin. The editor should do this automatically when started.
 
-## Setting the game instance
+## Set the game instance
 
-Now open the project settings and navigate to _Project - Maps & Modes_. Set the _Game Instance Class_ to *BP_GameInstance* and the Game Default Map to *MainMenuLevel*.
+Now open the project settings and navigate to _Project - Maps & Modes_. Set the _Game Instance Class_ to **BP_GameInstance** and the Game Default Map to **MainMenuLevel**.
 
 
-## Setting up Input for the example
+## Set up input for the example
 
-Open the project settings and navigate to Engine - Input. Add the following action mappings with a keyboard **and** a gamepad mapping of your choice: 
+Open the project settings and navigate to Engine - Input. Add the following action mappings with a keyboard **AND** a gamepad mapping of your choice: 
 - Pause
 - ShowFPS
 - Quicksave
 - Fire
 - Jump
 
-Add the following axis mappings with a keyboard **and** a gamepad mapping of your choice:
+Add the following axis mappings with a keyboard **AND** a gamepad mapping of your choice:
 - TurnRate
 - LookUpRate
 - MoveForward
@@ -53,7 +53,7 @@ Add the following axis mappings with a keyboard **and** a gamepad mapping of you
 
 
 ## [optional] Remove the dashed outline around focused UI items
-By default there is a dashed outline around the UI element that has user focus. You can remove this indicator if you want. To do this, open the project settings and navigate to _Engine _- _User Interface_. Set _Render Focus Rule_ to _Never_.
+By default there is a dashed outline around the UI element that has user focus. You can remove this indicator if you want. To do this, open the project settings and navigate to _Engine - User Interface_. Set _Render Focus Rule_ to _Never_.
 
 
 ## Testing the menu
