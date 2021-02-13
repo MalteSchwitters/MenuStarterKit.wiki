@@ -35,6 +35,7 @@ If you cloned the repository you will not have the _Binaries_ and _Intermediate_
 
 Now open the project settings and navigate to _Project - Maps & Modes_. Set the _Game Instance Class_ to **BP_GameInstance** and the Game Default Map to **MainMenuLevel**.
 
+![](https://lh4.googleusercontent.com/d6pjh6jl6dJpIuD93wSpJ3jnFxIzPRVHZ5zDzvcOVMxDP5F-FQbnpr8IJsgGi0GC4kc_SvFj0KsGFUymYkg8v2fWfiuSwqSYktH9DJGzem5UIIqKXQRnyV64i9XNshYW1sdRo2Pc)
 
 ## Set up input for the example
 
